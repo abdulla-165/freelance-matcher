@@ -1,0 +1,11 @@
+# UAE (Dubai) Rental Law Summary
+- **Primary Law**: Law No. 26 of 2007 (Regulating Relationship between Landlords and Tenants in Dubai), amended by Law No. 33 of 2008.
+- **Security Deposit (Article 20)**: Landlords may collect a security deposit but must return it (or the remainder) upon contract expiry.
+- **Condition of Property (Article 21)**: Tenant must hand back property in the same condition as received, *except for ordinary wear and tear*.
+- **Normal Wear and Tear Definitions**:
+    - Faded paint from sunlight.
+    - Minor scuff marks on walls from furniture.
+    - Worn carpet from regular foot traffic.
+    - Natural aging of fixtures.
+- **Illegal Deductions**: Landlords often try to charge for "Professional Cleaning" or "Repainting" for the next tenant. These are generally considered landlord's business costs, not tenant's responsibility unless the property was left in a "filthy" or damaged state.
+- **Dispute Resolution**: Rental Dispute Center (RDC).
